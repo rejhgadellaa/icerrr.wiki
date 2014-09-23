@@ -1,3 +1,6 @@
+0.052 (beta)
+  * Fix: once a station icon was stored locally, it didn't update when edited
+
 0.051 (beta)
   * Save station icons locally: cleanup log output
   * Fix: Tapping 'cast' icon sometimes crashed app
