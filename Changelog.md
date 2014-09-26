@@ -1,3 +1,19 @@
+0.058 (beta)
+  * New: when adding a station, Icerrr checks if it can actually play it
+  * Storage timeout outputs to 'warn' instead of 'error'
+
+0.057 (stable)
+  * Partial fix for chromecast notification not going away when Wifi is turned off
+
+0.056 (beta)
+  * Chromecast now shows station icon! (now playing info has been delayed, long story, you'd love it)
+
+0.055 (stable)
+  * Tweak: Play button now shows 'stop' icon when streaming
+  * Tweak: MediaStreamer enabled wifi when active (should minimize mobile data usage)
+  * Fix: MediaStreamer caused volume UI to pop up when notifications happened
+  * Fix: Other issues related to audio focus (incoming notifs, calls, etc)
+
 0.054 (stable)
   * Landscape support for 7 and 10" tablets
   * Minor tweaks
