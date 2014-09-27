@@ -1,3 +1,7 @@
+0.059 (beta)
+  * Fix: MediaStreamer would fall back to alarm sound when it shouldn't
+  * Fixes for 'check new station before adding'
+
 0.058 (beta)
   * New: when adding a station, Icerrr checks if it can actually play it
   * Storage timeout outputs to 'warn' instead of 'error'
