@@ -1,3 +1,6 @@
+0.060 (stable)
+  * Fixes for helpers.storeImageLocally
+
 0.059 (beta)
   * Fix: MediaStreamer would fall back to alarm sound when it shouldn't
   * Fixes for 'check new station before adding'
