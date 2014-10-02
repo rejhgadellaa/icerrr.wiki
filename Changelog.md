@@ -1,3 +1,6 @@
+0.066 (stable)
+  * Should fix INDEX_SIZE_ERR on Android 4.2.2 devices (A500s)
+
 0.065 (beta)
   * More results when searching for stations (20 for now, working on 'more' functionality)
   * Cleanup some log output
