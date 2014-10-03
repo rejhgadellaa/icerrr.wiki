@@ -1,3 +1,13 @@
+0.068 (beta)
+  * Wifi is always switched on when stream is started
+  * Wifi is turned off when stream is killed AND was off to begin with [1]
+  * Removed red border that appeared on some older devices
+  
+  [1] I think I got it right this time. Plz let me know if you're experiencing issues
+
+0.067 (beta)
+  * Wifi is turned on when alarm is fired (not turned off!)
+
 0.066 (stable)
   * Should fix INDEX_SIZE_ERR on Android 4.2.2 devices (A500s)
 
