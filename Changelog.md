@@ -1,5 +1,5 @@
 0.069 (stable)
-  * All the stuff the beta users where already enjoying
+  * All the stuff the beta users were already enjoying
 
 0.068 (beta)
   * Wifi is always switched on when stream is started
