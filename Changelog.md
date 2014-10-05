@@ -1,5 +1,9 @@
+0.070 (beta)
+   * New: set volume for alarms (default: 70%)
+   * Repeat options will hide/show when needed
+
 0.069 (stable)
-  * All the stuff the beta users were already enjoying
+  * All the stuff the beta users where already enjoying
 
 0.068 (beta)
   * Wifi is always switched on when stream is started
