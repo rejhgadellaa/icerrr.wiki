@@ -1,3 +1,7 @@
+0.079 (beta)
+  * Device ID's are now always hashed in log
+  * Bugfixes
+
 0.078 (stable)
   * Bugfixes
 
