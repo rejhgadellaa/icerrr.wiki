@@ -1,3 +1,6 @@
+0.078 (stable)
+  * Bugfixes
+
 0.077 (stable)
   * Fixes for the previous fixes for alarms... :(
   * Adding/editing alarms: Stations are now sorted by name
