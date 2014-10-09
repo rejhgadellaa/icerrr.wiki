@@ -1,3 +1,7 @@
+0.080 (stable)
+  * Should fix: Alarms with repeat disabled would (sometimes) repeat nonetheless (issue #69)
+  * Potential fix for dirble search errors (a bit more time between api calls)
+
 0.079 (beta)
   * Device ID's are now always hashed in log
   * Bugfixes
