@@ -1,3 +1,8 @@
+0.081 (stable)
+  * Fix #67: webintent getExtra sometimes failed when it shouldn't
+  * Fix #68: unfocus input when search is activated
+  * Bugfix: for helpers.getUniqueID()
+
 0.080 (stable)
   * Should fix: Alarms with repeat disabled would (sometimes) repeat nonetheless (issue #69)
   * Potential fix for dirble search errors (a bit more time between api calls)
