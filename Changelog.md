@@ -1,3 +1,11 @@
+0.083 (beta)
+  * Manually added stations are uploaded periodically for analytics
+  * Fix #70: ImageSearch sometimes is a 'nullpointer'
+  * Detect connection status on startup
+
+0.082 (stable)
+  * Fix #71: Audio focus doesn't always return volume to correct level
+
 0.081 (stable)
   * Fix #67: webintent getExtra sometimes failed when it shouldn't
   * Fix #68: unfocus input when search is activated
