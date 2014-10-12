@@ -1,3 +1,12 @@
+0.088 (stable)
+  * Minor tweaks, nothing you'll notice :)
+
+0.087 (stable)
+  * Bugfix
+
+0.086 (stable)
+  * New: Send feedback (see overflow menu)
+
 0.085 (stable)
   * Yes. Stuff is stable
 
