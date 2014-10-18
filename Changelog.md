@@ -1,3 +1,18 @@
+0.098 (stable)
+  * Improved startup cycle
+  * Bugfixes
+
+0.097 (stable)
+  * More improvements for handling playlists when adding stations manually
+  * Fix: app sometimes got confused when adding multiple stations manually
+
+0.096 (beta)
+  * Better handling of playlists (pls, m3u) when adding stations manually
+
+0.095 (beta)
+  * Notification info was not updated (still has issues, working on it)
+  * Fix: album art not always defaulting to station icon
+
 0.094 (beta)
   * When now playing is not available, default to station icon
   * Fix: possible nullpointer when using Dirble now playing
