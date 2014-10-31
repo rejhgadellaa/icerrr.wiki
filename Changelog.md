@@ -1,3 +1,32 @@
+v0.106 (stable)
+  * Tweaked startup procedure
+
+v0.105 (beta)
+  * More design tweaks
+
+0.104 (beta)
+  * Bugfix: repeat was not always stored correctly since 0.103
+
+0.103 (beta)
+  * Design improvements (new/edit alarm section)
+  * More bug fixes (minor stuff)
+
+0.102 (stable)
+  * More design tweaks
+  * Blended artwork for Android 5.0+
+  * Bugfixes
+
+0.101 (stable)
+  * Minor design tweaks
+
+0.100 (beta)
+  * 100th update!
+  * New style for app's home screen
+  * Fixes for now playing info
+
+0.099 (stable
+  * Holo light theme for dialogs
+
 0.098 (stable)
   * Improved startup cycle
   * Bugfixes
