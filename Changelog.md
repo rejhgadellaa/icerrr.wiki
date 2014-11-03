@@ -1,3 +1,8 @@
+v0.107 (stable)
+  * Minor optimizations for data usage
+  * App should launch a bit faster
+  * Some new icons
+
 v0.106 (stable)
   * Tweaked startup procedure
 
