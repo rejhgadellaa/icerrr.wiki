@@ -1,3 +1,16 @@
+v0.116 (stable)
+  * Some clean up for stable release
+
+v0.115 (beta)
+  * Potential fix for streams starting when ending a phonecall
+  * Improvements for how icons are cached on local storage
+
+v0.114 (beta)
+  * Minor improvements for adding/editing stations manually
+
+v0.113 (beta)
+  * Some fixes for adding/editing stations manually
+
 v0.112 (beta)
   * Lots of (experimental) improvements for manually adding and editing stations
   * Slightly faster startup time
