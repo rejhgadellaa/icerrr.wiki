@@ -1,3 +1,10 @@
+v0.123 (stable)
+  * Potential fix: Stream would sometimes fallback to 3FM
+  * Fix: service was not killed when audio focus was completely lost
+
+v0.122 (stable)
+  * More tweaks for design
+
 v0.121 (stable)
   * Fix: default (fallback) station icon would not load in channel list
   * Tweaks for UI (material icons, fixes and more)
