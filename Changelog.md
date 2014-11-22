@@ -1,3 +1,11 @@
+v0.127 (stable)
+  * New: Android Wear support!
+  * Bonus: Control Icerrr from your lockscreen and (BT) headsets
+  * More fixes for missing station images
+
+v0.126 (stable)
+  * Bugfixes
+
 v0.125 (stable)
   * Fix: Now playing info in notification was not always showing correct info
   * Color for notification icon (Android 5.0)
