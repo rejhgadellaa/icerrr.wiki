@@ -1,3 +1,8 @@
+v0.128 (stable)
+  * Search station: Better feedback when validation fails
+  * Fix: MediaStreamer didn't stop polling now playing info
+  * Bugfixes
+
 v0.127 (stable)
   * New: Android Wear support!
   * Bonus: Control Icerrr from your lockscreen and (BT) headsets
