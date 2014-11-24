@@ -1,3 +1,9 @@
+v0.131 (stable)
+  * Fix: gradient scrims now work on older android versions
+
+v0.130 (stable)
+  * More fixes for icons and images not loading properly (when. do. the bugs. stop... #terriblethunderbugs)
+
 v0.128 (stable)
   * Search station: Better feedback when validation fails
   * Fix: MediaStreamer didn't stop polling now playing info
