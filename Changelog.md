@@ -1,3 +1,14 @@
+v0.135 (stable)
+  * Fix: Stations added via Dirble would sometimes not validate when having multiple stream urls
+  * Minor tweaks
+
+v0.134 (stable)
+  * Tweaked 'now playing' info for media remotes (BT, Wear, lockscreen)
+  * Added 'stop' button capability for media remotes (BT, Wear, lockscreen)
+
+v0.133 (stable)
+  * Bugfix
+
 v0.132 (stable)
   * Fixes for icons with special characters in filename ('%' for example)
   * Fonts are now stored and loaded locally
