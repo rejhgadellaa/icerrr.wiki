@@ -1,3 +1,9 @@
+v0.138 (stable)
+  * Fix for notification actions not working
+
+v0.137 (stable)
+  * We're back.
+
 v0.136 (stable)
   * Continue playing when changing stream (Issue #111)
 
