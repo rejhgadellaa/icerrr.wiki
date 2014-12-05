@@ -1,3 +1,11 @@
+v0.142 (beta)
+  * Notification doesn't get dismissed when audio focus is lost (#117)
+  * Fixed some rough edges on the new icon(s)
+  * Fix: volume always defaulted to 50%
+
+v0.141 (beta)
+  * New app icon(s)
+
 v0.140 (stable)
   * Integration for Sleep As Android
   * Fix: Prompt for album art would show on every start
