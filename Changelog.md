@@ -1,3 +1,10 @@
+v0.145 (stable)
+  * Updated and cleaned up 'About' section
+  * Materialized app icon
+  * Fix: Notification was dismissed when audio focus was lost
+  * Fix: Roboto thin and light fonts on Android 4.4 and lower
+  * Cleaned up old files, app size slightly reduced
+
 v0.144 (beta)
   * Fix for Roboto thin and light fonts on Android 4.4 and lower
   * Cleaned up old files, app size slightly reduced
