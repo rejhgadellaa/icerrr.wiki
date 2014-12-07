@@ -1,3 +1,11 @@
+v0.147 (stable)
+  * New: Animation for play button when buffering
+  * Tap (almost) anywhere to dismiss overflow menu
+  * Added help for settings
+
+v0.146 (stable)
+  * Bugfix
+
 v0.145 (stable)
   * Updated and cleaned up 'About' section
   * Materialized app icon
