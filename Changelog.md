@@ -1,3 +1,11 @@
+0.150 (stable)
+  * Removed the donate button from the app
+  * Implemented message-from-developer system
+
+0.149 (stable)
+  * Fix: Buffer animation didn't show when switching stations
+  * Fix: stream would sometimes start when switching stations
+
 v0.148 (stable)
   * Fix: Nullpointer when now playing info returned invalid json
   * Fix: 'Null' value in notification when now playing was not available
