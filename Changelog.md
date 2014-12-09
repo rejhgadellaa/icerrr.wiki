@@ -1,3 +1,7 @@
+0.151 (stable)
+  * Fix: buffer animation when stream is paused
+  * Fix: stations update merging improved
+
 0.150 (stable)
   * Removed the donate button from the app
   * Implemented message-from-developer system
