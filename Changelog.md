@@ -1,3 +1,8 @@
+0.166 (stable)
+  * Icerrr now requires Android 4.1 Jellybean or higher
+  * New: option to disable sending of error logs to developer
+  * Error logs now also include Icerrr's logcat data
+
 0.165 (stable)
   * Stations can be removed from database by trigger from server
   * Fix: chromecast notification wasn't showing up anymore
