@@ -1,3 +1,7 @@
+0.169 (stable)
+  * Icerrr now only responds to 'media button' events when service is active (#143)
+  * Bug fixes
+
 0.168 (stable)
   * Replaced custom wakelock implementation with MediaPlayer.setWakeMode
   * Icerrr will now pause playback when headphones are unplugged
