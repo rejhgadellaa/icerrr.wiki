@@ -1,3 +1,9 @@
+0.199
+  * Loading overlay when downloading update
+
+0.198
+  * Fix: Network connection 'UNKNOWN' is no longer regarded as 'no connection'
+
 0.197
   * Fix: force resize when resuming app
 
