@@ -1,3 +1,8 @@
+0.208
+  * New setting: Show station icon
+  * Minor optimizations for Chrome ARC support
+  * Refresh button in the View Log screen
+
 0.206
   * Added stylesheet for landscape (mostly actionbar related)
 
