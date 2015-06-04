@@ -1,3 +1,7 @@
+0.216
+  * Some cleanup in MediaPlayer code
+  * Minor improvements
+
 0.214
   * Fix: alarm/snooze dialog should be more consistent
   * Visual tweaks
