@@ -1,4 +1,4 @@
-0.219 [TEST RELEASE]
+0.219
   * Fix: Stream would not resume after a phonecall (needs testing)
   * Some fixes for Chrome App Runtime
 
