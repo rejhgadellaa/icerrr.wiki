@@ -1,5 +1,5 @@
 0.221
-  * Improved handling of audio focus (under the hood)
+  * Improved handling of audio focus (handling of calls. notif sounds, voice input/output)
 
 0.220
   * Fix: Notification play/pause icon would sometimes display wrong state
