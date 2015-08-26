@@ -1,3 +1,7 @@
+0.224
+  * New loading animation in actionbar when updating "now playing" and album art
+  * Cleaned up install/update process
+
 0.223
   * Improvements for handling hardware volume buttons when in app (#178)
 
