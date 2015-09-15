@@ -1,3 +1,13 @@
+0.243
+  * Support for android menu button because they still exist
+  * Improvements for app update notifications
+  * Optimization for touch highlights
+
+0.242
+  * Hotfix: Loading of resources was messed up :S
+  * UI Fix: Update dialog now uses Yes/no as button labels instead of Ok/cancel
+  * Bugfixes and improvements
+
 0.240
   * Allow app update when not on wifi if user has initiated the check
   * Fix: Issues with loading album art (#185)
