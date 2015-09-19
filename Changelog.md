@@ -1,6 +1,9 @@
-0.249
+0.250
+  * Fix: check if urls are already URL encoded before downloading
+  * Fix: alarm station icons not updating after editing station
   * Hide FAB when scrolling down, show when going up
-  * GPU powered fades when possible
+  * GPU powered fades when possible for smoother experience
+  * Cleaned up overflow menu, feedback moved to Log & Feedback
   * Minor fixes and improvements
 
 0.248
