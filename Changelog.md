@@ -1,3 +1,11 @@
+0.252
+  * Dialogs (including timepicker) are now themed!
+  * Fix: nullpointers :S
+
+0.251
+  * New: snooze action for notification (when alarm is active)
+  * Fix: Scale notification's large icon size to notification_large_icon_height
+
 0.250
   * Fix: check if urls are already URL encoded before downloading
   * Fix: alarm station icons not updating after editing station
