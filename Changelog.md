@@ -1,3 +1,7 @@
+0.255
+  * Fix: Play button kept spinning after stopping a chromecast session
+  * Fix: removing a station checks alarms and can remove them, too
+
 0.254
   * New: backup and restore station data (in Settings)
 
