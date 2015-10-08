@@ -1,3 +1,7 @@
+0.314
+  * New: report analytics (android version, app version, device model)
+  * Fix: station icon got lost when editing a station
+
 0.313
   * New UI for changing station icons when editing stations
 
