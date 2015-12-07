@@ -1,3 +1,13 @@
+0.327
+  * Fix for station details not always showing station icon
+  * Minor fixes for cancelling chromecast playback
+
+0.326
+  * Optimized javascript, css and images
+
+0.325
+  * Bugfixes and improvements
+
 0.323
   * Bugfixes and improvements
 
