@@ -1,3 +1,10 @@
+0.335
+  * Fix for manually adding stations
+  * Minor improvements
+
+0.334
+  * Minor improvements
+
 0.333
   * Ditched polymer icons for improved performance
 
