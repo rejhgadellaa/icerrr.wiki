@@ -1,4 +1,7 @@
-0.345
+0.347
+  * Bugfixes
+
+0.346
   * Fixes for stream getting stuck in buffering state
   * Fix for now playing info sometimes showing "& #4" at the end
 
