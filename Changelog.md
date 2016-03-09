@@ -1,3 +1,9 @@
+0.354
+  * Secure communication with Icerrr API via https
+
+0.353
+  * New: On Android Wear, say "OK Google, Open radio"
+
 0.352
   * New: control radio with intents (from apps like Tasker)
 
