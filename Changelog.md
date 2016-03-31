@@ -1,3 +1,10 @@
+0.356
+  * Landscape mode for station details screen
+
+0.355
+  * Fix for importing icons
+  * Minor style tweak
+
 0.354
   * Secure communication with Icerrr API via https
 
